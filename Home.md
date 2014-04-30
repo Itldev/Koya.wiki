@@ -1,3 +1,4 @@
 Koya Wiki home page
 
-Authentication modifications
+[Authentication specification](https://github.com/Itldev/Koya/wiki/Authentication)
+
