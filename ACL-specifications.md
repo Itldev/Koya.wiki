@@ -3,7 +3,7 @@
 Koya Model Objects ACL are defaultly defined as follow 
 
 * Company are standard Share site
-* Spaces don't iherit default acl
+* Spaces don't inherit default acl
 * Dossiers don't inherit acl
 
 
